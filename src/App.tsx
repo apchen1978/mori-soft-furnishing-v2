@@ -3,6 +3,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import { initHeroCanvas } from './webgl/heroCanvas';
+import DemoContact from './components/DemoContact';
 import { initDrapeCanvas } from './webgl/drapeCanvas';
 import {
   assetPath,
@@ -457,6 +458,7 @@ export default function App() {
 
           <div className="container hero-grid">
             <div className="hero-copy">
+              <p className="journey-pill">第 1 步 · 客人看到</p>
               <p className="meta-line">窗簾與軟裝規劃 · 虛構品牌概念示範</p>
               <h1 className="hero-title">
                 讓光，成為家的
@@ -937,6 +939,10 @@ export default function App() {
               >
                 開啟完整空間需求 Brief
               </button>
+              <DemoContact
+                label="加 LINE 聯絡我們"
+                note="示範：這裡可接店家的 LINE 官方帳號或智慧客服；按鈕不會真的送出任何東西。"
+              />
             </div>
           </div>
         </section>
