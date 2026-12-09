@@ -459,7 +459,7 @@ export default function App() {
           <div className="container hero-grid">
             <div className="hero-copy">
               <p className="journey-pill">第 1 步 · 客人看到</p>
-              <p className="meta-line">窗簾與軟裝規劃 · 虛構品牌概念示範</p>
+              <p className="meta-line">窗簾與軟裝規劃 · 虛擬品牌概念示範</p>
               <h1 className="hero-title">
                 讓光，成為家的
                 <br />
@@ -899,7 +899,7 @@ export default function App() {
                 整理成一份可談的需求。
               </h2>
               <p className="section-sub">
-                從下方直接點選你想規劃的空間，開啟需求整理面板並複製摘要。此站為虛構品牌教學示範，未啟用線上收件與通訊連結。
+                從下方直接點選你想規劃的空間，開啟需求整理面板並複製摘要。此站為虛擬品牌教學示範，未啟用線上收件與通訊連結。
               </p>
             </div>
 
@@ -952,7 +952,7 @@ export default function App() {
         <div className="container footer-inner">
           <span className="footer-brand">MORI</span>
           <span className="footer-tag">
-            窗簾與軟裝規劃 · 虛構品牌教學示範頁
+            窗簾與軟裝規劃 · 虛擬品牌教學示範頁
           </span>
           <span className="footer-note">
             無外部表單送出 · 無聯絡帳號綁定
