@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import DemoContact from './DemoContact';
 import {
   BRIEF_MOODS,
   BRIEF_PRIORITIES,
@@ -404,6 +405,16 @@ export function SpaceBriefDrawer({
                 ? '請手動選取上方摘要複製'
                 : '複製需求摘要'}
           </button>
+          <div className="drawer-send">
+            <p className="drawer-send-title">下一步 · 把需求傳給店家</p>
+            <p className="drawer-send-meta">
+              示範：店家 LINE @示範店家 · 電話 0900-000-000（示範）
+            </p>
+            <DemoContact
+              label="傳給店家"
+              note="示範：正式版會把上方摘要傳到店家的 LINE 官方帳號或智慧客服；此示範不會送出任何資料。"
+            />
+          </div>
           <p className="drawer-boundary">
             此為教學示範工具，不是報價或預約表單；所有內容只留在你的瀏覽器，不會傳送至任何伺服器。
           </p>
